@@ -1,0 +1,1 @@
+Instant View is the feature to open web page "instantly" using the MTProto special API.
