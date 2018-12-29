@@ -10,4 +10,5 @@
     { "-startintray", KeyFormat::NoValues },
     { "-sendpath"   , KeyFormat::AllLeftValues },
     { "-workdir"    , KeyFormat::OneValue },
-    { "--"          , KeyFormat::OneValue },```
+    { "--"          , KeyFormat::OneValue },
+```
