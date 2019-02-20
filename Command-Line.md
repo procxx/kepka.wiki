@@ -12,3 +12,5 @@
     { "-workdir"    , KeyFormat::OneValue },
     { "--"          , KeyFormat::OneValue },
 ```
+
+See [upstream wiki](https://github.com/telegramdesktop/tdesktop/wiki/Command-Line-Switches) for detailed reference.
